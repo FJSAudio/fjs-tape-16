@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FJS Tape 16 — A tape machine DAW for macOS</title>
+<meta name="description" content="FJS Tape 16 is a 16-track tape machine DAW: commit to the take, mix in real time, every track through tape. Fully mappable to your MIDI controller. Free 14-day trial.">
+<link rel="icon" href="img/icon-256.png">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="FJS Tape 16">
+      <img src="img/icon-256.png" alt="">
+      <span class="wordmark">FJS TAPE 16</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#features">Features</a>
+      <a href="#video">Video</a>
+      <a href="#controllers">Controllers</a>
+      <a href="#download">Download</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-rust btn-small" href="#download">Free trial</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== 1. Hero -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="label">16-track tape machine DAW</span>
+          <h1>Record to tape.<br>Again.</h1>
+        </div>
+        <div>
+          <p class="lede">A DAW that feels like the sixties, with the tools of today. <strong>Every track runs through tape.</strong></p>
+          <div class="cta">
+            <a class="btn btn-rust" href="#download" data-download>Download free trial</a>
+            <a class="btn btn-ink" href="#video"><span class="play"></span>Watch the video</a>
+          </div>
+          <p class="small">macOS<span class="dot">·</span>Apple Silicon and Intel<span class="dot">·</span>Windows coming soon</p>
+        </div>
+      </div>
+      <div class="machine">
+        <video src="media/hero-deck.mp4" poster="media/hero-deck.jpg" autoplay muted loop playsinline preload="auto" aria-label="The FJS Tape 16 deck in PLAY, reels turning"></video>
+      </div>
+      <div class="caption"><span>16 tracks · 2" tape · 15 ips</span><span>Now playing</span></div>
+    </div>
+  </section>
+
+  <!-- ===== 2. Video -->
+  <section class="band" id="video">
+    <div class="wrap">
+      <div class="section-head">
+        <div><span class="label">The video</span><h2>See it run.</h2></div>
+        <p class="lede">One minute with the machine: the tape, the mixer, and a controller in your hands.</p>
+      </div>
+      <!-- The player loads only when clicked (youtube-nocookie): no YouTube requests or cookies before that. -->
+      <div class="video" style="background-image: url(img/video-poster.jpg)" role="button" tabindex="0" aria-label="Play the FJS Tape 16 video"
+           onclick="this.innerHTML='<iframe src=&quot;https://www.youtube-nocookie.com/embed/B5unVNlvty0?autoplay=1&amp;rel=0&quot; title=&quot;FJS Tape 16&quot; allow=&quot;autoplay; encrypted-media; picture-in-picture; fullscreen&quot; allowfullscreen></iframe>';this.onclick=null;"
+           onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}">
+        <span class="playbig" aria-hidden="true"></span>
+        <span class="note">Plays from YouTube</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 3. Intro -->
+  <section class="intro" id="features">
+    <div class="wrap">
+      <span class="label">The idea</span>
+      <h2>Commit to the take.</h2>
+      <p class="lede">FJS Tape 16 is a multitrack tape machine on your screen. You record committing to the performance, you mix in real time, and every track plays through tape, with its warmth and its movement. When a take needs fixing, a timeline unfolds over the machine; then you print back to tape and keep going.</p>
+    </div>
+  </section>
+
+  <!-- ===== 4. Feature blocks -->
+  <section class="block">
+    <div class="wrap">
+      <div class="block-head">
+        <div><span class="label">Record</span><h2>Tape.</h2></div>
+        <p class="lede">Every track is one continuous tape from the top of the session. Record over a section and it's replaced: no hidden takes, no playlists. The reels, the tension arms and the pinch roller move with the transport.</p>
+      </div>
+      <figure class="clip"><video data-src="media/tape.mp4" poster="media/tape.jpg" muted loop playsinline preload="none" aria-label="Tape running past the heads"></video></figure>
+      <div class="pair">
+        <div><h3>Punch in, punch out.</h3><p>Drop in on the fly, or set IN and OUT and let auto punch do it.</p></div>
+        <div><h3>A safety net.</h3><p>Whatever a take records over is kept, ready to play back or restore.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="block-head">
+        <div><span class="label">Calibration</span><h2>Tape character.</h2></div>
+        <p class="lede">Align the machine like an engineer would: tape speed, EQ curve, bias, saturation, wow and flutter, head bump, hiss and tape age. It colours what plays from tape, never the live input.</p>
+      </div>
+      <figure class="clip"><video data-src="media/character.mp4" poster="media/character.jpg" muted loop playsinline preload="none" aria-label="The calibration panel"></video></figure>
+      <div class="pair">
+        <div><h3>A studio alignment.</h3><p>Start from a classic 15 ips factory setup, then make it yours and save presets.</p></div>
+        <div><h3>Varispeed.</h3><p>Up to 12 % faster or slower, pitch and pace together, like a real capstan.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="block-head">
+        <div><span class="label">Mix</span><h2>Mixer and channel strips.</h2></div>
+        <p class="lede">Sixteen channel strips and a master: a VU meter with real ballistics, pan, Sel, Mute, Solo and Ready on every channel, and long-throw faders.</p>
+      </div>
+      <figure class="clip"><video data-src="media/mixer.mp4" poster="media/mixer.jpg" muted loop playsinline preload="none" aria-label="The mixer with its VU meters moving"></video></figure>
+      <div class="pair">
+        <div><h3>Inserts on every track.</h3><p>Your AU and VST3 plug-ins before the fader. Drag to reorder.</p></div>
+        <div><h3>Master inserts.</h3><p>Processing on the mix bus, before the master fader.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block block-wood">
+    <div class="wrap">
+      <div class="block-head">
+        <div><span class="label">Control</span><h2>Hands on.</h2></div>
+        <p class="lede">Map the machine to your MIDI controller: faders, pan, Sel, Mute, Solo, the transport, and any parameter in your plug-ins. More feel on the knobs, fewer clicks with the mouse.</p>
+      </div>
+      <figure class="clip"><video data-src="media/hands-on.mp4" poster="media/hands-on.jpg" muted loop playsinline preload="none" aria-label="A knob on a MIDI controller moving a plug-in's control on screen"></video></figure>
+      <div class="pair">
+        <div><h3>Mackie Control and HUI.</h3><p>Motor faders, displays and meters follow the session.</p></div>
+        <div><h3>Control Link.</h3><p>Touch a plug-in parameter, move a knob: they're linked.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="block-head">
+        <div><span class="label">Movement</span><h2>Automation.</h2></div>
+        <p class="lede">Write moves while the tape plays and they play back with it: faders, pan and mute, and plug-in parameters, on the tracks and on the master.</p>
+      </div>
+      <figure class="clip"><video data-src="media/automation.mp4" poster="media/automation.jpg" muted loop playsinline preload="none" aria-label="Faders, pan and mute moving on the mixer"></video></figure>
+      <div class="pair">
+        <div><h3>Latch and Touch.</h3><p>Latch holds the last value until stop; Touch returns when you let go.</p></div>
+        <div><h3>Undo last pass.</h3><p>Tape has no undo, but the last automation pass does.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap">
+      <div class="block-head">
+        <div><span class="label">Timeline</span><h2>Edit, then print to tape.</h2></div>
+        <p class="lede">When a take needs fixing, the timeline unfolds over the machine: split, move and delete regions, fades, crossfades and region gain, with full undo while it's open.</p>
+      </div>
+      <figure class="clip"><video data-src="media/edit.mp4" poster="media/edit.jpg" muted loop playsinline preload="none" aria-label="The timeline with the tracks' regions"></video></figure>
+      <div class="pair">
+        <div><h3>Print to tape.</h3><p>Commit the edits and each track is one continuous tape again.</p></div>
+        <div><h3>Untouched audio stays exact.</h3><p>What you didn't edit comes out bit for bit.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 5. Feature grid -->
+  <section class="grid-section">
+    <div class="wrap">
+      <div class="section-head">
+        <div><span class="label">And more</span><h2>The whole machine.</h2></div>
+        <p class="lede">Everything a tape-first session needs, from the first take to the bounce.</p>
+      </div>
+      <div class="grid">
+        <div><h3>16 tracks.</h3><p>Sixteen tape tracks, any input of your interface to any track.</p></div>
+        <div><h3>AU and VST3 plug-ins.</h3><p>Effects and instruments, scanned in a separate process so a broken one can't take the app down.</p></div>
+        <div><h3>Master inserts.</h3><p>Compression and EQ on the mix bus, before the master fader.</p></div>
+        <div><h3>Mackie Control + extenders.</h3><p>Chain up to four units, channels 1–8, 9–16 and on.</p></div>
+        <div><h3>HUI.</h3><p>For surfaces in HUI mode, with displays and meters.</p></div>
+        <div><h3>MIDI learn + Control Link.</h3><p>Any knob, button or fader to any function or plug-in parameter.</p></div>
+        <div><h3>Auto punch.</h3><p>Set IN, OUT, pre-roll and post-roll; the machine does the rest.</p></div>
+        <div><h3>Safety net.</h3><p>Every overwrite is kept: listen to it and restore it.</p></div>
+        <div><h3>Varispeed.</h3><p>±12 % on the capstan, from the knob or from your controller.</p></div>
+        <div><h3>MIDI tracks + piano roll.</h3><p>Play virtual instruments, edit the notes, print them to tape.</p></div>
+        <div><h3>Bounce.</h3><p>The master, stems, or ping-pong tracks back onto tape.</p></div>
+        <div><h3>Metronome.</h3><p>Click, beep or wood, with accent and level. Never on tape, never in a bounce.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 6. Controllers -->
+  <section class="band" id="controllers">
+    <div class="wrap">
+      <div class="section-head">
+        <div><span class="label">Controllers</span><h2>Bring your own surface.</h2></div>
+        <p class="lede">Mackie Control, HUI or MIDI learn: pick your model in Settings and FJS Tape 16 tells you how to set it up.</p>
+      </div>
+      <div class="brands">
+        <div><h3>Icon</h3><p>Platform M+, Platform X+, V1-M, V1-X, P1-M, P1-X, P1-Nano, QCon Pro G2</p></div>
+        <div><h3>Behringer</h3><p>X-Touch, X-Touch Extender, X-Touch Compact, X-Touch One, X-Touch Mini</p></div>
+        <div><h3>PreSonus</h3><p>FaderPort 16, FaderPort 8, FaderPort</p></div>
+        <div><h3>SSL</h3><p>UF8, UF1, via SSL 360</p></div>
+        <div><h3>Studiologic</h3><p>SL Mixface</p></div>
+        <div><h3>Mackie</h3><p>MCU Pro, MCU Pro XT, HUI</p></div>
+        <div><h3>Softube · Waves</h3><p>Console 1 Fader, FIT Controller</p></div>
+        <div><h3>Any MIDI controller</h3><p>Knobs, faders and buttons with MIDI learn and Control Link</p></div>
+      </div>
+      <p class="fine">Built and tested with an Icon Platform M+. The others are set up from their documented Mackie Control or HUI modes. Closed protocols such as EUCON are not supported.</p>
+    </div>
+  </section>
+
+  <!-- ===== 7. Free trial -->
+  <section class="trial" id="download">
+    <div class="wrap trial-row">
+      <div>
+        <span class="label">Download</span>
+        <h2>Try FJS Tape 16 free for 14 days.</h2>
+        <p class="lede">The installer includes the full trial. After it, FJS Tape keeps playing and mixing in demo mode.</p>
+        <p class="note-open">First time: if macOS says the installer can't be opened, right-click it and choose Open, or go to System Settings › Privacy &amp; Security and click Open Anyway.</p>
+      </div>
+      <div class="cta">
+        <a class="btn btn-rust" href="#download" data-download>Download for Mac</a>
+        <span class="btn btn-ghost" aria-disabled="true">Windows coming soon</span>
+        <a class="btn btn-ink" href="downloads/FJS_Tape_16_User_Guide.pdf">User guide (PDF)</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 8. Price -->
+  <section class="price">
+    <div class="wrap price-row">
+      <div>
+        <span class="label">Price</span>
+        <h2>Early access.</h2>
+        <p class="lede">FJS Tape 16 will be 19 USD at launch. The first users get a free serial: write to <a class="mail" href="mailto:info.fjsaudio@gmail.com">info.fjsaudio@gmail.com</a>.</p>
+      </div>
+      <div class="card">
+        <div class="card-top"><span>FJS TAPE 16</span><span>Launch price</span></div>
+        <div class="amount"><strong>$19</strong><span>USD</span></div>
+        <p>16 tracks, tape character, mixer, automation, controllers.</p>
+        <span class="btn btn-rust btn-block is-disabled" aria-disabled="true">Coming soon</span>
+        <p class="card-note">Early users: a free serial by email.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 9. FAQ -->
+  <section class="faq" id="faq">
+    <div class="wrap">
+      <span class="label">FAQ</span>
+      <h2>Common questions.</h2>
+      <div class="qa">
+        <details><summary>Is FJS Tape 16 available now?</summary><p>It's in early access: download the installer and try it free for 14 days. The first users can ask for a free serial at info.fjsaudio@gmail.com.</p></details>
+        <details><summary>What do I need to run it?</summary><p>A Mac with macOS 10.13 High Sierra or later (Apple Silicon: macOS 11 or later). 8 GB of memory or more is recommended.</p></details>
+        <details><summary>Do I need an internet connection?</summary><p>No. Activation works offline: paste your serial and you're in.</p></details>
+        <details><summary>What happens when the trial ends?</summary><p>FJS Tape goes into demo mode: you can still play back and mix, but not record, print or save, until you activate a serial.</p></details>
+        <details><summary>Is recording destructive?</summary><p>Yes, like tape: a new take replaces what was there. The safety net keeps what was overwritten, and the timeline lets you edit before you print.</p></details>
+        <details><summary>Which controllers work?</summary><p>Mackie Control and HUI surfaces, extenders, and any MIDI controller through MIDI learn. See <a href="#controllers">Controllers</a>.</p></details>
+        <details><summary>Is there a Windows version?</summary><p>Coming soon.</p></details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-row">
+    <a class="brand" href="#top"><img src="img/icon-256.png" alt=""><span class="wordmark">FJS TAPE 16</span></a>
+    <span>FJS Audio · <a href="mailto:info.fjsaudio@gmail.com">info.fjsaudio@gmail.com</a></span>
+  </div>
+</footer>
+
+<script>
+  // Where the installer is. Set DOWNLOAD_URL to publish it elsewhere (or with your own domain).
+  // Left empty on GitHub Pages (<user>.github.io/<repo>/), it's that repository's latest release,
+  // whose asset is always named FJS-Tape-16.pkg. Anywhere else, the buttons go to the Download section.
+  let DOWNLOAD_URL = "";
+  if (!DOWNLOAD_URL && location.hostname.endsWith(".github.io")) {
+    const user = location.hostname.split(".")[0], repo = location.pathname.split("/")[1] || location.hostname;
+    DOWNLOAD_URL = `https://github.com/${user}/${repo}/releases/latest/download/FJS-Tape-16.pkg`;
+  }
+  if (DOWNLOAD_URL) document.querySelectorAll("[data-download]").forEach(a => a.href = DOWNLOAD_URL);
+
+  // The feature loops load and play only while they're on screen.
+  const io = new IntersectionObserver(entries => entries.forEach(e => {
+    const v = e.target;
+    if (e.isIntersecting) { if (!v.src) v.src = v.dataset.src; v.play().catch(() => {}); }
+    else v.pause();
+  }), { rootMargin: "200px" });
+  document.querySelectorAll("video[data-src]").forEach(v => io.observe(v));
+</script>
+</body>
+</html>
